@@ -1,0 +1,56 @@
+# Core WebSocket and async dependencies
+websocket-client==1.6.1
+aiohttp==3.9.1
+httpx-ws==0.5.0
+httpx==0.25.2
+pydantic
+zstandard
+
+# NLP libraries
+transformers==4.36.2
+torch
+nltk==3.8.1
+textblob==0.17.1
+vaderSentiment==3.3.2
+spacy
+syllables==1.0.8
+cmudict==1.0.13
+sentence-transformers==2.2.2
+langdetect==1.0.9  # Language detection
+
+# ONNX Runtime for GoEmotions
+onnxruntime==1.16.3
+optimum[onnxruntime]==1.15.0
+onnx==1.15.0
+
+# Database and caching
+redis==5.0.1
+asyncpg
+sqlalchemy==2.0.23
+alembic==1.13.1
+peewee==3.17.0
+psycopg2-binary==2.9.7
+
+# API and web server
+flask==3.0.0
+waitress==2.1.2
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+structlog==23.2.0
+click==8.1.7
+prometheus-client==0.19.0
+
+# ATProto SDK
+atproto
+
+# CLI and utilities
+requests==2.31.0
+aiohttp-cors==0.7.0
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.12.0
+isort==5.13.2

@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "timestamp": "20250907_000753",
+    "start_time": "2025-09-07T00:07:53.333555",
+    "total_posts_planned": 5,
+    "save_interval": 2,
+    "last_updated": "2025-09-07T00:07:53.335441",
+    "total_posts_processed": 5,
+    "elapsed_time_seconds": 0.0018990039825439453,
+    "posts_per_second": 2632.9591964846204
+  },
+  "results": [
+    {
+      "id": 0,
+      "text": "Felt dumb today, but playas fuck up too.",
+      "classification": "Error",
+      "is_joke": false,
+      "processing_time_ms": 0.03695487976074219,
+      "timestamp": "2025-09-07T00:07:53.333602"
+    },
+    {
+      "id": 1,
+      "text": "山本惜しかった。。残念。",
+      "classification": "Error",
+      "is_joke": false,
+      "processing_time_ms": 0.015974044799804688,
+      "timestamp": "2025-09-07T00:07:53.333633"
+    },
+    {
+      "id": 2,
+      "text": "We had MSN Messenger. Not TikTok.",
+      "classification": "Error",
+      "is_joke": false,
+      "processing_time_ms": 0.016927719116210938,
+      "timestamp": "2025-09-07T00:07:53.334518"
+    },
+    {
+      "id": 3,
+      "text": "Allegedly one dropped a Hind in Iraq with a bomb 😂",
+      "classification": "Error",
+      "is_joke": false,
+      "processing_time_ms": 0.0152587890625,
+      "timestamp": "2025-09-07T00:07:53.334541"
+    },
+    {
+      "id": 4,
+      "text": "I took a nap to try to have energy for later",
+      "classification": "Error",
+      "is_joke": false,
+      "processing_time_ms": 0.0209808349609375,
+      "timestamp": "2025-09-07T00:07:53.335432"
+    }
+  ]
+}

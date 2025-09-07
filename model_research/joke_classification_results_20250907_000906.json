@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "timestamp": "20250907_000906",
+    "start_time": "2025-09-07T00:09:06.261506",
+    "total_posts_planned": 3,
+    "save_interval": 2,
+    "last_updated": "2025-09-07T00:09:12.763129",
+    "total_posts_processed": 3,
+    "elapsed_time_seconds": 6.5016961097717285,
+    "posts_per_second": 0.4614180591263175
+  },
+  "results": [
+    {
+      "id": 0,
+      "text": "Felt dumb today, but playas fuck up too.",
+      "classification": "Not a joke",
+      "is_joke": false,
+      "processing_time_ms": 2486.4420890808105,
+      "timestamp": "2025-09-07T00:09:08.747971"
+    },
+    {
+      "id": 1,
+      "text": "山本惜しかった。。残念。",
+      "classification": "Not a joke",
+      "is_joke": false,
+      "processing_time_ms": 2117.901086807251,
+      "timestamp": "2025-09-07T00:09:10.866160"
+    },
+    {
+      "id": 2,
+      "text": "We had MSN Messenger. Not TikTok.",
+      "classification": "Not a joke",
+      "is_joke": false,
+      "processing_time_ms": 1893.4009075164795,
+      "timestamp": "2025-09-07T00:09:12.763044"
+    }
+  ]
+}
